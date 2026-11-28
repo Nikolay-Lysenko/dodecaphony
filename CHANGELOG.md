@@ -18,7 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 * New transformation: `shuffle` (for free atonality and perturbations).
 * When calculating sonority stability, more weight can be assigned to the most dissonant interval.
 
-## Changed:
+### Changed:
 
 * Dependency management migrated from `requirements` to `uv`.
 * Releases to PyPI are made with GitHub Actions.
@@ -79,7 +79,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 * Calculation of Lilypond note duration is corrected.
 
-## Removed:
+### Removed:
 
 * `consistency_of_rhythm_with_meter` scoring function isn't needed any more.
 
@@ -101,7 +101,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [0.1.3] - 2021-11-13
 
-## Added:
+### Added:
 
 * New scoring functions:
   - `absence_of_aimless_fluctuations`
@@ -110,7 +110,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [0.1.2] - 2021-08-10
 
-## Added:
+### Added:
 
 * New scoring functions:
   - `absence_of_simultaneous_skips`
@@ -119,13 +119,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 * New transformation: `rotation`.
 * Weights of scores.
 
-## Changed:
+### Changed:
 
 * `pause_swap` transformation is renamed to `pause_shift`.
 
 ## [0.1.1] - 2021-06-07
 
-## Added:
+### Added:
 
 * Users can configure initial values of temporal and sonic content and freeze immutable parts.
 * YAML representation is saved (and can be re-used further in initial values).
@@ -133,17 +133,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   - `climax_explicity`
   - `stackability`
 
-## Changed:
+### Changed:
 
 * Optimization runs in parallel.
 
-## Fixed:
+### Fixed:
 
 * Beams are deduplicated.
 
 ## [0.1.0] - 2021-05-03
 
-## Added:
+### Added:
 
 * Initial version of the `Fragment` class.
 * Scoring functions:
